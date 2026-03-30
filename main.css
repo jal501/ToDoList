@@ -1,0 +1,24 @@
+.item-description {
+  padding: 5px;
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+  width: 200px;
+  margin-bottom: 10px;
+}
+
+.item-completed:checked + .item-description {
+  text-decoration: line-through;
+  color: #999;
+}
+
+#add{
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
